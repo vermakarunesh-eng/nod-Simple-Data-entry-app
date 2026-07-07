@@ -1,0 +1,12 @@
+{
+  "name": "data-entry-admin-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node and React data entry form with admin dashboard.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
